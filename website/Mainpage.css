@@ -1,0 +1,72 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.obox{
+    border:solid 1px black;
+    height:600px;
+    
+}
+#in1{
+    border:solid 1px;
+    height:75px;
+    background-color: black;
+    
+    
+}
+#in2{
+    border:solid 1px;
+    height:523px;
+    background-image: url(in2.avif);
+    background-repeat: no-repeat;
+    background-size: 1300px 523px;
+}
+ul li{
+    border:solid 1px;
+    height:75px;
+    width:140px;
+    float: left;
+   text-align: center;
+   line-height: 70px;
+   margin-left: 10px;
+}
+a{
+    color: white;
+}
+#but{
+    margin-top: 25px;
+    border-radius: 10px;
+    margin-left: 180px;
+    height: 25px;
+    width:80px;
+    margin-bottom: 10px;
+    color: black;
+    background-color: wheat;
+    
+
+}
+#navlogo{
+
+    float: left;
+    margin-left: 50px;
+    
+}
+ul li a{
+    color: wheat;
+    font-size: 22px;
+    text-decoration: none;
+}
+#in21{
+    margin-top: 180px;
+    margin-left: 0px;
+    color: red;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+    font-style: oblique;
+ 
+}
+img{
+    margin-left: 0px;
+    margin-top: 0px;
+}

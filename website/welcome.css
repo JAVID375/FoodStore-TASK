@@ -1,0 +1,28 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+    background-image: url(welcome.jpg);
+    background-repeat: no-repeat;
+    background-size: 1275px 600px;
+}
+div{
+    margin-top: 200px;
+    margin-left: 150px;
+    color: red;
+    font-size: 50px;
+    align-items: center;
+    text-align: center;
+}
+button{
+    background-color: black;
+    color: white;
+    border: none;
+    height: 30px;
+    width: 100px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-left:25px;
+}
